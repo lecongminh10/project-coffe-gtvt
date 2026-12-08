@@ -35,7 +35,7 @@
     <div class="card border-0 shadow-sm rounded-4 mb-4 p-3 bg-white">
         <div class="row g-3 align-items-center">
             <div class="col-md-7">
-                <div class="input-group">
+                <div class="input-group product-search-group">
                     <span class="input-group-text bg-white border-end-0 text-muted rounded-start-pill ps-3">
                         <i class="fas fa-search"></i>
                     </span>
@@ -43,19 +43,19 @@
                            placeholder="Tìm tên món: Cà phê muối, Trà đào, Latte..." 
                            value="@Model.SearchKeyword" 
                            onkeyup="if(event.key === 'Enter') executeSearch()" />
-                    <button class="btn btn-coffee-primary rounded-end-pill px-4" type="button" onclick="executeSearch()">
+                    <button class="btn btn-coffee-primary rounded-end-pill px-4 product-search-submit" type="button" onclick="executeSearch()">
                         Tìm Kiếm
                     </button>
                     @if (!string.IsNullOrEmpty(Model.SearchKeyword) || Model.SelectedCategoryId != null)
                     {
-                        <button class="btn btn-outline-secondary rounded-pill ms-2" type="button" onclick="resetFilter()" title="Xóa bộ lọc">
+                        <button class="btn btn-outline-secondary rounded-pill ms-2 product-filter-reset" type="button" onclick="resetFilter()" title="Xóa bộ lọc">
                             <i class="fas fa-times me-1"></i> Xóa lọc
                         </button>
                     }
                 </div>
             </div>
             <div class="col-md-5 text-md-end">
-                <div class="d-flex align-items-center justify-content-md-end gap-2">
+                <div class="d-flex align-items-center justify-content-md-end gap-2 product-sort-control">
                     <label class="form-label mb-0 text-muted small text-nowrap"><i class="fas fa-sort-amount-down text-warning"></i> Sắp xếp:</label>
                     <select id="sortSelect" class="form-select form-select-sm rounded-pill w-auto" onchange="changeSort(this.value)">
                         <option value="" selected="@(string.IsNullOrEmpty(Model.SortOrder))">Mặc định (Bán chạy)</option>
@@ -67,7 +67,7 @@
             </div>
         </div>
         <!-- Quick search tags -->
-        <div class="d-flex align-items-center gap-2 mt-3 pt-2 border-top flex-wrap">
+        <div class="d-flex align-items-center gap-2 mt-3 pt-2 border-top flex-wrap quick-search-tags">
             <span class="text-muted small fw-bold"><i class="fas fa-bolt text-warning me-1"></i> Gợi ý nhanh:</span>
             <button type="button" class="btn btn-sm btn-light rounded-pill px-3 py-1 small" onclick="document.getElementById('searchKeyword').value='Cà phê'; executeSearch();">☕ Cà phê</button>
             <button type="button" class="btn btn-sm btn-light rounded-pill px-3 py-1 small" onclick="document.getElementById('searchKeyword').value='Trà'; executeSearch();">🍵 Trà hoa quả</button>
