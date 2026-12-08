@@ -134,18 +134,18 @@ public class CoffeeShopDbContext : DbContext
 
         // Seed Products
         modelBuilder.Entity<Product>().HasData(
-            new Product { ProductId = 1, Name = "Cà Phê Đen Đá", Price = 25000, CategoryId = 1, Description = "Robusta nguyên chất Đắk Lắk pha phin truyền thống, vị đắng thanh đậm đà.", ImageUrl = "/images/products/ca-phe-den.jpg", IsAvailable = true, IsFeatured = true },
-            new Product { ProductId = 2, Name = "Cà Phê Sữa Đá", Price = 29000, CategoryId = 1, Description = "Cà phê đậm đà hòa quyện cùng sữa đặc béo ngậy, thức uống quốc dân.", ImageUrl = "/images/products/ca-phe-sua.jpg", IsAvailable = true, IsFeatured = true },
-            new Product { ProductId = 3, Name = "Bạc Xỉu Sài Gòn", Price = 32000, CategoryId = 1, Description = "Nhiều sữa đặc và sữa tươi kèm một chút cà phê thơm dịu dàng.", ImageUrl = "/images/products/bac-xiu.jpg", IsAvailable = true, IsFeatured = false },
-            new Product { ProductId = 4, Name = "Espresso Đậm Vị", Price = 35000, CategoryId = 2, Description = "Chiết xuất áp suất cao từ hạt Arabica Cầu Đất nguyên chất.", ImageUrl = "/images/products/espresso.jpg", IsAvailable = true, IsFeatured = false },
-            new Product { ProductId = 5, Name = "Cappuccino Ý", Price = 45000, CategoryId = 2, Description = "Espresso kết hợp sữa nóng và lớp bọt sữa dày mịn rắc bột cacao.", ImageUrl = "/images/products/cappuccino.jpg", IsAvailable = true, IsFeatured = true },
-            new Product { ProductId = 6, Name = "Caramel Macchiato", Price = 49000, CategoryId = 2, Description = "Sốt caramel béo ngọt quyện cùng vị đắng nhẹ của cà phê pha máy.", ImageUrl = "/images/products/macchiato.jpg", IsAvailable = true, IsFeatured = true },
-            new Product { ProductId = 7, Name = "Trà Đào Cam Sả", Price = 39000, CategoryId = 3, Description = "Trà đen hương đào thanh mát, sả tươi ngát hương cùng miếng đào giòn ngọt.", ImageUrl = "/images/products/tra-dao.jpg", IsAvailable = true, IsFeatured = true },
-            new Product { ProductId = 8, Name = "Trà Vải Hoa Nhài", Price = 39000, CategoryId = 3, Description = "Trà lài thơm nức kết hợp quả vải ngâm ngọt mọng nước.", ImageUrl = "/images/products/tra-vai.jpg", IsAvailable = true, IsFeatured = false },
-            new Product { ProductId = 9, Name = "Matcha Đá Xay Kem Béo", Price = 49000, CategoryId = 4, Description = "Bột trà xanh Nhật Bản xay nhuyễn với đá viên và lớp kem tươi whipping cream.", ImageUrl = "/images/products/matcha-ice.jpg", IsAvailable = true, IsFeatured = true },
-            new Product { ProductId = 10, Name = "Socola Bạc Hà Đá Xay", Price = 49000, CategoryId = 4, Description = "Hương vị sô cô la đậm đà the mát cùng tinh chất bạc hà sảng khoái.", ImageUrl = "/images/products/choco-mint.jpg", IsAvailable = true, IsFeatured = false },
-            new Product { ProductId = 11, Name = "Bánh Tiramisu Ý", Price = 38000, CategoryId = 5, Description = "Bánh kem phô mai mascarpone đượm vị cà phê rượu nhẹ rắc bột cacao.", ImageUrl = "/images/products/tiramisu.jpg", IsAvailable = true, IsFeatured = true },
-            new Product { ProductId = 12, Name = "Bánh Croissant Bơ Pháp", Price = 32000, CategoryId = 5, Description = "Bánh sừng bò nướng giòn rụm với nhiều lớp bơ thơm ngát.", ImageUrl = "/images/products/croissant.jpg", IsAvailable = true, IsFeatured = false }
+            new Product { ProductId = 1, Name = "Cà Phê Đen Đá", Price = 25000, CategoryId = 1, Description = "Robusta nguyên chất Đắk Lắk pha phin truyền thống, vị đắng thanh đậm đà.", ImageUrl = "/images/products/ca-phe-den.svg", IsAvailable = true, IsFeatured = true },
+            new Product { ProductId = 2, Name = "Cà Phê Sữa Đá", Price = 29000, CategoryId = 1, Description = "Cà phê đậm đà hòa quyện cùng sữa đặc béo ngậy, thức uống quốc dân.", ImageUrl = "/images/products/ca-phe-sua.svg", IsAvailable = true, IsFeatured = true },
+            new Product { ProductId = 3, Name = "Bạc Xỉu Sài Gòn", Price = 32000, CategoryId = 1, Description = "Nhiều sữa đặc và sữa tươi kèm một chút cà phê thơm dịu dàng.", ImageUrl = "/images/products/bac-xiu.svg", IsAvailable = true, IsFeatured = false },
+            new Product { ProductId = 4, Name = "Espresso Đậm Vị", Price = 35000, CategoryId = 2, Description = "Chiết xuất áp suất cao từ hạt Arabica Cầu Đất nguyên chất.", ImageUrl = "/images/products/espresso.svg", IsAvailable = true, IsFeatured = false },
+            new Product { ProductId = 5, Name = "Cappuccino Ý", Price = 45000, CategoryId = 2, Description = "Espresso kết hợp sữa nóng và lớp bọt sữa dày mịn rắc bột cacao.", ImageUrl = "/images/products/cappuccino.svg", IsAvailable = true, IsFeatured = true },
+            new Product { ProductId = 6, Name = "Caramel Macchiato", Price = 49000, CategoryId = 2, Description = "Sốt caramel béo ngọt quyện cùng vị đắng nhẹ của cà phê pha máy.", ImageUrl = "/images/products/macchiato.svg", IsAvailable = true, IsFeatured = true },
+            new Product { ProductId = 7, Name = "Trà Đào Cam Sả", Price = 39000, CategoryId = 3, Description = "Trà đen hương đào thanh mát, sả tươi ngát hương cùng miếng đào giòn ngọt.", ImageUrl = "/images/products/tra-dao.svg", IsAvailable = true, IsFeatured = true },
+            new Product { ProductId = 8, Name = "Trà Vải Hoa Nhài", Price = 39000, CategoryId = 3, Description = "Trà lài thơm nức kết hợp quả vải ngâm ngọt mọng nước.", ImageUrl = "/images/products/tra-vai.svg", IsAvailable = true, IsFeatured = false },
+            new Product { ProductId = 9, Name = "Matcha Đá Xay Kem Béo", Price = 49000, CategoryId = 4, Description = "Bột trà xanh Nhật Bản xay nhuyễn với đá viên và lớp kem tươi whipping cream.", ImageUrl = "/images/products/matcha-ice.svg", IsAvailable = true, IsFeatured = true },
+            new Product { ProductId = 10, Name = "Socola Bạc Hà Đá Xay", Price = 49000, CategoryId = 4, Description = "Hương vị sô cô la đậm đà the mát cùng tinh chất bạc hà sảng khoái.", ImageUrl = "/images/products/choco-mint.svg", IsAvailable = true, IsFeatured = false },
+            new Product { ProductId = 11, Name = "Bánh Tiramisu Ý", Price = 38000, CategoryId = 5, Description = "Bánh kem phô mai mascarpone đượm vị cà phê rượu nhẹ rắc bột cacao.", ImageUrl = "/images/products/tiramisu.svg", IsAvailable = true, IsFeatured = true },
+            new Product { ProductId = 12, Name = "Bánh Croissant Bơ Pháp", Price = 32000, CategoryId = 5, Description = "Bánh sừng bò nướng giòn rụm với nhiều lớp bơ thơm ngát.", ImageUrl = "/images/products/croissant.svg", IsAvailable = true, IsFeatured = false }
         );
 
         // Seed Coffee Tables
@@ -265,7 +265,7 @@ public class CoffeeShopDbContext : DbContext
                 Slug = "nghe-thuat-thuong-thuc-ca-phe-pha-phin",
                 Summary = "Từng giọt cà phê nhỏ chậm rãi qua chiếc phin nhôm không chỉ là cách chiết xuất hương vị, mà là cả một nét văn hóa sống chậm thanh tao của người Việt.",
                 Content = "<p>Cà phê phin từ lâu đã trở thành biểu tượng của sự tĩnh lặng và kiên nhẫn. Những giọt Robusta sánh đậm hòa cùng sữa đặc béo ngọt tạo nên bản hòa ca vị giác khó quên...</p>",
-                ImageUrl = "/images/products/ca-phe-den.jpg",
+                ImageUrl = "/images/products/ca-phe-den.svg",
                 AuthorId = 1,
                 PublishedAt = new DateTime(2026, 9, 15),
                 ViewCount = 385,
@@ -278,7 +278,7 @@ public class CoffeeShopDbContext : DbContext
                 Slug = "hanh-trinh-hat-arabica-cau-dat",
                 Summary = "Nằm ở độ cao trên 1500m so với mực nước biển, Cầu Đất (Đà Lạt) được thiên nhiên ưu ái khí hậu ôn đới lý tưởng để ươm mầm những hạt Arabica thơm ngọt dịu dàng.",
                 Content = "<p>Những trái cà phê chín đỏ được người nông dân hái thủ công, sơ chế ướt và rang mộc ở mức vừa phải để lưu giữ trọn vẹn hương hoa cỏ thanh nhã...</p>",
-                ImageUrl = "/images/products/espresso.jpg",
+                ImageUrl = "/images/products/espresso.svg",
                 AuthorId = 1,
                 PublishedAt = new DateTime(2026, 9, 18),
                 ViewCount = 290,
@@ -291,7 +291,7 @@ public class CoffeeShopDbContext : DbContext
                 Slug = "khai-truong-khong-gian-rooftop-san-vuon",
                 Summary = "Coffee Paradise chính thức ra mắt khu vực sân vườn ngoài trời ngập tràn cây xanh và góc rooftop ngắm hoàng hôn cực chill dành cho các bạn trẻ.",
                 Content = "<p>Với mong muốn mang lại nguồn cảm hứng bất tận khi làm việc và trò chuyện, khu vực sân vườn được trang bị hệ thống phun sương mát mẻ và ổ cắm điện tiện lợi...</p>",
-                ImageUrl = "/images/products/tra-dao.jpg",
+                ImageUrl = "/images/products/tra-dao.svg",
                 AuthorId = 1,
                 PublishedAt = new DateTime(2026, 9, 20),
                 ViewCount = 512,

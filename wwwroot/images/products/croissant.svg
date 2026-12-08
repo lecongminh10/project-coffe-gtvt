@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 400 300" role="img" aria-label="Bánh Croissant Bơ Pháp">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e9b456"/><stop offset="1" stop-color="#a96124"/></linearGradient><radialGradient id="glow"><stop stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="400" height="300" fill="url(#bg)"/><circle cx="75" cy="60" r="145" fill="url(#glow)"/><circle cx="335" cy="260" r="150" fill="url(#glow)"/>
+<path d="M0 250q90-40 190 0t210-2v52H0z" fill="#281910" opacity=".13"/>
+<ellipse cx="200" cy="222" rx="112" ry="17" fill="#2b1a13" opacity=".12"/><path d="M91 178q14-63 70-72 25-38 58-8 53-5 77 80-55 25-205 0z" fill="#e9b456" stroke="#a96124" stroke-width="5"/><path d="M112 164q24-29 46-24m18-25q23-20 42 1m25 17q20-8 34 19" fill="none" stroke="#fff0ca" stroke-width="7" stroke-linecap="round"/><path d="M110 181q83 21 180 0" fill="none" stroke="#a96124" stroke-width="5"/><rect x="20" y="246" width="360" height="38" rx="19" fill="#21130f" opacity=".72"/><text x="200" y="271" font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#fff">Bánh Croissant Bơ Pháp</text>
+</svg>

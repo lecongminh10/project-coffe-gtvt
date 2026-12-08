@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
-      <rect width="100%" height="100%" fill="#f8bbd0"/>
-      <circle cx="200" cy="130" r="65" fill="rgba(255,255,255,0.15)"/>
-      <text x="50%" y="145" font-family="sans-serif" font-size="42" text-anchor="middle" fill="#ffffff">☕</text>
-      <rect x="30" y="220" width="340" height="46" rx="23" fill="rgba(0,0,0,0.35)"/>
-      <text x="50%" y="250" font-family="sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">🌸 Trà Vải Hoa Nhài</text>
-    </svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 400 300" role="img" aria-label="Trà Vải Hoa Nhài">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3d6bd"/><stop offset="1" stop-color="#bb6b64"/></linearGradient><radialGradient id="glow"><stop stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="400" height="300" fill="url(#bg)"/><circle cx="75" cy="60" r="145" fill="url(#glow)"/><circle cx="335" cy="260" r="150" fill="url(#glow)"/>
+<path d="M0 250q90-40 190 0t210-2v52H0z" fill="#281910" opacity=".13"/>
+<ellipse cx="200" cy="232" rx="108" ry="15" fill="#21130f" opacity=".12"/><path d="M125 118h150l-17 113q-3 23-24 23h-70q-21 0-24-23z" fill="#f8f3e8" fill-opacity=".3" stroke="#fff" stroke-opacity=".8" stroke-width="5"/><path d="M135 153h130l-12 78q-3 20-22 20h-62q-19 0-22-20z" fill="#f3d6bd"/><rect x="155" y="125" width="25" height="24" rx="5" fill="#fff" opacity=".38" transform="rotate(12 167 137)"/><rect x="207" y="146" width="25" height="24" rx="5" fill="#fff" opacity=".38" transform="rotate(-9 219 158)"/><rect x="226" y="112" width="25" height="24" rx="5" fill="#fff" opacity=".38" transform="rotate(7 238 124)"/><path d="M226 88l22-35" stroke="#f9eee0" stroke-width="8" stroke-linecap="round"/><circle cx="283" cy="112" r="24" fill="#f7a54d"/><path d="M280 88q17-22 31-10" fill="none" stroke="#66854c" stroke-width="7"/><rect x="20" y="246" width="360" height="38" rx="19" fill="#21130f" opacity=".72"/><text x="200" y="271" font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#fff">Trà Vải Hoa Nhài</text>
+</svg>

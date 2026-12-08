@@ -41,7 +41,7 @@
                         <div class="cart-item-card">
                             <div class="row align-items-center g-3">
                                 <div class="col-auto">
-                                    <img src="@item.ImageUrl" alt="@item.ProductName" class="rounded-3 shadow-sm" style="width: 64px; height: 64px; object-fit: cover;" onerror="this.src='/images/products/ca-phe-den.jpg'" />
+                                    <img src="@ImageUrlHelper.ProductImage(item.ImageUrl)" alt="@item.ProductName" class="rounded-3 shadow-sm" style="width: 64px; height: 64px; object-fit: cover;" onerror="this.onerror=null;this.src='@ImageUrlHelper.DefaultProductImage'" />
                                 </div>
                                 <div class="col">
                                     <h6 class="fw-bold text-dark mb-1">@item.ProductName</h6>

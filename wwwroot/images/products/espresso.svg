@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 400 300" role="img" aria-label="Espresso Đậm Vị">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#704027"/><stop offset="1" stop-color="#29160f"/></linearGradient><radialGradient id="glow"><stop stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="400" height="300" fill="url(#bg)"/><circle cx="75" cy="60" r="145" fill="url(#glow)"/><circle cx="335" cy="260" r="150" fill="url(#glow)"/>
+<path d="M0 250q90-40 190 0t210-2v52H0z" fill="#281910" opacity=".13"/>
+<ellipse cx="200" cy="211" rx="105" ry="20" fill="#2b1a13" opacity=".12"/><path d="M100 140h168l-17 63q-5 17-22 17h-89q-17 0-22-17z" fill="#f4eee6" stroke="#c9b8a3" stroke-width="6"/><path d="M112 145h144l-11 42H123z" fill="#29160f"/><ellipse cx="184" cy="144" rx="72" ry="12" fill="#c68b4c"/><path d="M136 143q30-11 55 1t48 0" fill="none" stroke="#f1cf8e" stroke-width="5"/><rect x="20" y="246" width="360" height="38" rx="19" fill="#21130f" opacity=".72"/><text x="200" y="271" font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#fff">Espresso Đậm Vị</text>
+</svg>

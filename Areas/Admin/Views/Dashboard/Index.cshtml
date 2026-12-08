@@ -191,7 +191,7 @@
                     @foreach (var p in Model.TopProducts)
                     {
                         <li class="list-group-item d-flex align-items-center gap-3 px-0 py-3 border-bottom border-light">
-                            <img src="@p.ImageUrl" alt="@p.Name" class="rounded-3 shadow-sm" style="width: 48px; height: 48px; object-fit: cover;" onerror="this.src='/images/products/ca-phe-den.jpg'" />
+                            <img src="@ImageUrlHelper.ProductImage(p.ImageUrl)" alt="@p.Name" class="rounded-3 shadow-sm" style="width: 48px; height: 48px; object-fit: cover;" onerror="this.onerror=null;this.src='@ImageUrlHelper.DefaultProductImage'" />
                             <div class="flex-grow-1">
                                 <h6 class="fw-bold mb-1 text-dark" style="font-size: 0.95rem;">@p.Name</h6>
                                 <span class="badge bg-light text-muted" style="font-size: 0.72rem;">@(p.Category?.Name ?? "Đồ uống")</span>

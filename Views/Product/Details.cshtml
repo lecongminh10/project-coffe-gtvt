@@ -21,7 +21,7 @@
         <div class="row g-0">
             <div class="col-lg-5">
                 <div class="h-100 d-flex align-items-center justify-content-center p-4" style="background: linear-gradient(135deg, #FFF7ED 0%, #FFEDD5 100%); min-height: 380px;">
-                    <img src="@Model.ImageUrl" alt="@Model.Name" class="img-fluid rounded-4 shadow-md transition" style="max-height: 350px; object-fit: cover;" onerror="this.src='/images/products/ca-phe-den.jpg'" />
+                    <img src="@ImageUrlHelper.ProductImage(Model.ImageUrl)" alt="@Model.Name" class="img-fluid rounded-4 shadow-md transition" style="max-height: 350px; object-fit: cover;" onerror="this.onerror=null;this.src='@ImageUrlHelper.DefaultProductImage'" />
                 </div>
             </div>
             <div class="col-lg-7 p-4 p-md-5 d-flex flex-column justify-content-center">
@@ -125,7 +125,7 @@
                     <div class="col">
                         <div class="product-card-modern">
                             <div class="product-thumb-box" style="padding-top: 70%;">
-                                <img src="@r.ImageUrl" alt="@r.Name" onerror="this.src='/images/products/ca-phe-den.jpg'" />
+                                <img src="@ImageUrlHelper.ProductImage(r.ImageUrl)" alt="@r.Name" onerror="this.onerror=null;this.src='@ImageUrlHelper.DefaultProductImage'" />
                             </div>
                             <div class="product-card-body">
                                 <h6 class="product-card-title">

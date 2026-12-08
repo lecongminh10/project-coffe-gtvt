@@ -74,7 +74,7 @@
                         <label class="form-label fw-bold small text-muted">Ảnh Món Hiện Tại / Thay Đổi</label>
                         <div class="image-upload-dropzone" onclick="document.getElementById('editImageInput').click()">
                             <div class="image-upload-preview-box">
-                                <img id="editImagePreview" src="@(string.IsNullOrEmpty(Model.ImageUrl) ? "/images/products/ca-phe-den.jpg" : Model.ImageUrl)" alt="@Model.Name" onerror="this.src='/images/products/ca-phe-den.jpg'" />
+                                <img id="editImagePreview" src="@ImageUrlHelper.ProductImage(Model.ImageUrl)" alt="@Model.Name" onerror="this.onerror=null;this.src='@ImageUrlHelper.DefaultProductImage'" />
                             </div>
                             <div class="fw-bold text-dark small mb-1"><i class="fas fa-camera me-1 text-warning"></i>Nhấn để thay đổi ảnh mới</div>
                             <p class="text-muted" style="font-size: 0.75rem; margin-bottom: 0;">Nếu không chọn ảnh mới, hệ thống sẽ giữ nguyên ảnh hiện tại.</p>

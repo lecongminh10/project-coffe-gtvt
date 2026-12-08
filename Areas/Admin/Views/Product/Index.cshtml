@@ -70,7 +70,7 @@
                             <tr>
                                 <td class="ps-3 fw-bold text-muted">#@item.ProductId</td>
                                 <td>
-                                    <img src="@item.ImageUrl" alt="@item.Name" class="rounded-3 shadow-sm" style="width: 48px; height: 48px; object-fit: cover;" onerror="this.src='/images/products/ca-phe-den.jpg'" />
+                                    <img src="@ImageUrlHelper.ProductImage(item.ImageUrl)" alt="@item.Name" class="rounded-3 shadow-sm" style="width: 48px; height: 48px; object-fit: cover;" onerror="this.onerror=null;this.src='@ImageUrlHelper.DefaultProductImage'" />
                                 </td>
                                 <td>
                                     <div class="fw-bold text-dark">@item.Name</div>

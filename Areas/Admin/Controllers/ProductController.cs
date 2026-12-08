@@ -74,7 +74,7 @@ public class ProductController : Controller
             }
             else if (string.IsNullOrEmpty(product.ImageUrl))
             {
-                product.ImageUrl = "/images/products/ca-phe-den.jpg";
+                product.ImageUrl = "/images/products/ca-phe-den.svg";
             }
 
             _context.Add(product);

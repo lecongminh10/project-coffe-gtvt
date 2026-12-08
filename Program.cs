@@ -64,6 +64,29 @@ if (!app.Environment.IsDevelopment())
     app.UseHttpsRedirection();
 }
 
+// Compatibility for existing databases/API clients that still use the old .jpg
+// product paths. The bundled product artwork is SVG, so rewrite to the real file.
+app.Use(async (context, next) =>
+{
+    var requestPath = context.Request.Path.Value;
+    if (!string.IsNullOrEmpty(requestPath) &&
+        context.Request.Path.StartsWithSegments("/images/products") &&
+        requestPath.EndsWith(".jpg", StringComparison.OrdinalIgnoreCase))
+    {
+        var svgRequestPath = $"{requestPath[..^4]}.svg";
+        var svgFilePath = Path.Combine(
+            app.Environment.WebRootPath,
+            svgRequestPath.TrimStart('/').Replace('/', Path.DirectorySeparatorChar));
+
+        if (File.Exists(svgFilePath))
+        {
+            context.Request.Path = svgRequestPath;
+        }
+    }
+
+    await next();
+});
+
 app.UseStaticFiles();
 
 app.UseRouting();

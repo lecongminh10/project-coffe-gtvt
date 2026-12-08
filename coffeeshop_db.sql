@@ -228,18 +228,18 @@ BEGIN
     IF NOT EXISTS(SELECT 1 FROM `__EFMigrationsHistory` WHERE `MigrationId` = '20260917150108_InitialCreate') THEN
 
     INSERT INTO `Products` (`ProductId`, `CategoryId`, `Description`, `ImageUrl`, `IsAvailable`, `IsFeatured`, `Name`, `Price`)
-    VALUES (1, 1, 'Robusta nguyên chất Đắk Lắk pha phin truyền thống, vị đắng thanh đậm đà.', '/images/products/ca-phe-den.jpg', TRUE, TRUE, 'Cà Phê Đen Đá', 25000.0),
-    (2, 1, 'Cà phê đậm đà hòa quyện cùng sữa đặc béo ngậy, thức uống quốc dân.', '/images/products/ca-phe-sua.jpg', TRUE, TRUE, 'Cà Phê Sữa Đá', 29000.0),
-    (3, 1, 'Nhiều sữa đặc và sữa tươi kèm một chút cà phê thơm dịu dàng.', '/images/products/bac-xiu.jpg', TRUE, FALSE, 'Bạc Xỉu Sài Gòn', 32000.0),
-    (4, 2, 'Chiết xuất áp suất cao từ hạt Arabica Cầu Đất nguyên chất.', '/images/products/espresso.jpg', TRUE, FALSE, 'Espresso Đậm Vị', 35000.0),
-    (5, 2, 'Espresso kết hợp sữa nóng và lớp bọt sữa dày mịn rắc bột cacao.', '/images/products/cappuccino.jpg', TRUE, TRUE, 'Cappuccino Ý', 45000.0),
-    (6, 2, 'Sốt caramel béo ngọt quyện cùng vị đắng nhẹ của cà phê pha máy.', '/images/products/macchiato.jpg', TRUE, TRUE, 'Caramel Macchiato', 49000.0),
-    (7, 3, 'Trà đen hương đào thanh mát, sả tươi ngát hương cùng miếng đào giòn ngọt.', '/images/products/tra-dao.jpg', TRUE, TRUE, 'Trà Đào Cam Sả', 39000.0),
-    (8, 3, 'Trà lài thơm nức kết hợp quả vải ngâm ngọt mọng nước.', '/images/products/tra-vai.jpg', TRUE, FALSE, 'Trà Vải Hoa Nhài', 39000.0),
-    (9, 4, 'Bột trà xanh Nhật Bản xay nhuyễn với đá viên và lớp kem tươi whipping cream.', '/images/products/matcha-ice.jpg', TRUE, TRUE, 'Matcha Đá Xay Kem Béo', 49000.0),
-    (10, 4, 'Hương vị sô cô la đậm đà the mát cùng tinh chất bạc hà sảng khoái.', '/images/products/choco-mint.jpg', TRUE, FALSE, 'Socola Bạc Hà Đá Xay', 49000.0),
-    (11, 5, 'Bánh kem phô mai mascarpone đượm vị cà phê rượu nhẹ rắc bột cacao.', '/images/products/tiramisu.jpg', TRUE, TRUE, 'Bánh Tiramisu Ý', 38000.0),
-    (12, 5, 'Bánh sừng bò nướng giòn rụm với nhiều lớp bơ thơm ngát.', '/images/products/croissant.jpg', TRUE, FALSE, 'Bánh Croissant Bơ Pháp', 32000.0);
+    VALUES (1, 1, 'Robusta nguyên chất Đắk Lắk pha phin truyền thống, vị đắng thanh đậm đà.', '/images/products/ca-phe-den.svg', TRUE, TRUE, 'Cà Phê Đen Đá', 25000.0),
+    (2, 1, 'Cà phê đậm đà hòa quyện cùng sữa đặc béo ngậy, thức uống quốc dân.', '/images/products/ca-phe-sua.svg', TRUE, TRUE, 'Cà Phê Sữa Đá', 29000.0),
+    (3, 1, 'Nhiều sữa đặc và sữa tươi kèm một chút cà phê thơm dịu dàng.', '/images/products/bac-xiu.svg', TRUE, FALSE, 'Bạc Xỉu Sài Gòn', 32000.0),
+    (4, 2, 'Chiết xuất áp suất cao từ hạt Arabica Cầu Đất nguyên chất.', '/images/products/espresso.svg', TRUE, FALSE, 'Espresso Đậm Vị', 35000.0),
+    (5, 2, 'Espresso kết hợp sữa nóng và lớp bọt sữa dày mịn rắc bột cacao.', '/images/products/cappuccino.svg', TRUE, TRUE, 'Cappuccino Ý', 45000.0),
+    (6, 2, 'Sốt caramel béo ngọt quyện cùng vị đắng nhẹ của cà phê pha máy.', '/images/products/macchiato.svg', TRUE, TRUE, 'Caramel Macchiato', 49000.0),
+    (7, 3, 'Trà đen hương đào thanh mát, sả tươi ngát hương cùng miếng đào giòn ngọt.', '/images/products/tra-dao.svg', TRUE, TRUE, 'Trà Đào Cam Sả', 39000.0),
+    (8, 3, 'Trà lài thơm nức kết hợp quả vải ngâm ngọt mọng nước.', '/images/products/tra-vai.svg', TRUE, FALSE, 'Trà Vải Hoa Nhài', 39000.0),
+    (9, 4, 'Bột trà xanh Nhật Bản xay nhuyễn với đá viên và lớp kem tươi whipping cream.', '/images/products/matcha-ice.svg', TRUE, TRUE, 'Matcha Đá Xay Kem Béo', 49000.0),
+    (10, 4, 'Hương vị sô cô la đậm đà the mát cùng tinh chất bạc hà sảng khoái.', '/images/products/choco-mint.svg', TRUE, FALSE, 'Socola Bạc Hà Đá Xay', 49000.0),
+    (11, 5, 'Bánh kem phô mai mascarpone đượm vị cà phê rượu nhẹ rắc bột cacao.', '/images/products/tiramisu.svg', TRUE, TRUE, 'Bánh Tiramisu Ý', 38000.0),
+    (12, 5, 'Bánh sừng bò nướng giòn rụm với nhiều lớp bơ thơm ngát.', '/images/products/croissant.svg', TRUE, FALSE, 'Bánh Croissant Bơ Pháp', 32000.0);
 
     END IF;
 END //
@@ -568,9 +568,9 @@ BEGIN
     IF NOT EXISTS(SELECT 1 FROM `__EFMigrationsHistory` WHERE `MigrationId` = '20260921022245_AddExpandedTables') THEN
 
     INSERT INTO `News` (`NewsId`, `AuthorId`, `Content`, `ImageUrl`, `IsActive`, `PublishedAt`, `Slug`, `Summary`, `Title`, `ViewCount`)
-    VALUES (1, 1, '<p>Cà phê phin từ lâu đã trở thành biểu tượng của sự tĩnh lặng và kiên nhẫn. Những giọt Robusta sánh đậm hòa cùng sữa đặc béo ngọt tạo nên bản hòa ca vị giác khó quên...</p>', '/images/products/ca-phe-den.jpg', TRUE, TIMESTAMP '2026-09-15 00:00:00', 'nghe-thuat-thuong-thuc-ca-phe-pha-phin', 'Từng giọt cà phê nhỏ chậm rãi qua chiếc phin nhôm không chỉ là cách chiết xuất hương vị, mà là cả một nét văn hóa sống chậm thanh tao của người Việt.', 'Nghệ Thuật Thưởng Thức Cà Phê Pha Phin Truyền Thống Việt Nam', 385),
-    (2, 1, '<p>Những trái cà phê chín đỏ được người nông dân hái thủ công, sơ chế ướt và rang mộc ở mức vừa phải để lưu giữ trọn vẹn hương hoa cỏ thanh nhã...</p>', '/images/products/espresso.jpg', TRUE, TIMESTAMP '2026-09-18 00:00:00', 'hanh-trinh-hat-arabica-cau-dat', 'Nằm ở độ cao trên 1500m so với mực nước biển, Cầu Đất (Đà Lạt) được thiên nhiên ưu ái khí hậu ôn đới lý tưởng để ươm mầm những hạt Arabica thơm ngọt dịu dàng.', 'Hành Trình Hạt Arabica Từ Vùng Đất Cầu Đất Đến Tách Cà Phê Của Bạn', 290),
-    (3, 1, '<p>Với mong muốn mang lại nguồn cảm hứng bất tận khi làm việc và trò chuyện, khu vực sân vườn được trang bị hệ thống phun sương mát mẻ và ổ cắm điện tiện lợi...</p>', '/images/products/tra-dao.jpg', TRUE, TIMESTAMP '2026-09-20 00:00:00', 'khai-truong-khong-gian-rooftop-san-vuon', 'Coffee Paradise chính thức ra mắt khu vực sân vườn ngoài trời ngập tràn cây xanh và góc rooftop ngắm hoàng hôn cực chill dành cho các bạn trẻ.', 'Khai Trương Không Gian Rooftop & Sân Vườn Xanh Mát', 512);
+    VALUES (1, 1, '<p>Cà phê phin từ lâu đã trở thành biểu tượng của sự tĩnh lặng và kiên nhẫn. Những giọt Robusta sánh đậm hòa cùng sữa đặc béo ngọt tạo nên bản hòa ca vị giác khó quên...</p>', '/images/products/ca-phe-den.svg', TRUE, TIMESTAMP '2026-09-15 00:00:00', 'nghe-thuat-thuong-thuc-ca-phe-pha-phin', 'Từng giọt cà phê nhỏ chậm rãi qua chiếc phin nhôm không chỉ là cách chiết xuất hương vị, mà là cả một nét văn hóa sống chậm thanh tao của người Việt.', 'Nghệ Thuật Thưởng Thức Cà Phê Pha Phin Truyền Thống Việt Nam', 385),
+    (2, 1, '<p>Những trái cà phê chín đỏ được người nông dân hái thủ công, sơ chế ướt và rang mộc ở mức vừa phải để lưu giữ trọn vẹn hương hoa cỏ thanh nhã...</p>', '/images/products/espresso.svg', TRUE, TIMESTAMP '2026-09-18 00:00:00', 'hanh-trinh-hat-arabica-cau-dat', 'Nằm ở độ cao trên 1500m so với mực nước biển, Cầu Đất (Đà Lạt) được thiên nhiên ưu ái khí hậu ôn đới lý tưởng để ươm mầm những hạt Arabica thơm ngọt dịu dàng.', 'Hành Trình Hạt Arabica Từ Vùng Đất Cầu Đất Đến Tách Cà Phê Của Bạn', 290),
+    (3, 1, '<p>Với mong muốn mang lại nguồn cảm hứng bất tận khi làm việc và trò chuyện, khu vực sân vườn được trang bị hệ thống phun sương mát mẻ và ổ cắm điện tiện lợi...</p>', '/images/products/tra-dao.svg', TRUE, TIMESTAMP '2026-09-20 00:00:00', 'khai-truong-khong-gian-rooftop-san-vuon', 'Coffee Paradise chính thức ra mắt khu vực sân vườn ngoài trời ngập tràn cây xanh và góc rooftop ngắm hoàng hôn cực chill dành cho các bạn trẻ.', 'Khai Trương Không Gian Rooftop & Sân Vườn Xanh Mát', 512);
 
     END IF;
 END //

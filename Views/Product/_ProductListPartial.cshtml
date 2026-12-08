@@ -29,7 +29,7 @@ else
                                 <i class="fas fa-fire-alt"></i> Bán chạy
                             </span>
                         }
-                        <img src="@item.ImageUrl" alt="@item.Name" loading="lazy" onerror="this.src='/images/products/ca-phe-den.jpg'" />
+                        <img src="@ImageUrlHelper.ProductImage(item.ImageUrl)" alt="@item.Name" loading="lazy" onerror="this.onerror=null;this.src='@ImageUrlHelper.DefaultProductImage'" />
                         <span class="product-category-chip">
                             @(item.Category?.Name ?? "Đồ uống")
                         </span>
